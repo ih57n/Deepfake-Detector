@@ -3,7 +3,7 @@
 A deep learning–based CLI project for detecting and analyzing deepfake videos.
 This repository contains training and testing of a deep-learning model. If you want to use it right away, there is also a pretrained model hosted on Hugging Face to be downloaded and used right away.
 
-Note: This application uses Conda as its interpeter. Be sure to have conda installed before running the application. 
+Note: This application uses Conda as its interpeter. Be sure to have Conda installed before running the application. 
 
 
 ---
